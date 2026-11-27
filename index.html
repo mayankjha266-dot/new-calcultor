@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>SMART CALCULATOR</h1>
+        <p>Scientific Calculator | Web Development Project</p>
+    </header>
+
+    <main>
+
+        <section class="calculator">
+
+            <div class="calculator-heading">
+                <h2>Scientific Calculator</h2>
+                <button id="mode">DEG</button>
+            </div>
+
+            <div class="display-area">
+                <input type="text" id="display" placeholder="0" readonly>
+                <p id="message">Ready to calculate</p>
+            </div>
+
+            <!-- Memory Controls moved inside .calculator -->
+            <div class="memory-controls">
+                <button data-action="memory-clear">MC</button>
+                <button data-action="memory-recall">MR</button>
+                <button data-action="memory-add">M+</button>
+                <button data-action="memory-subtract">M−</button>
+                <button data-action="copy-result">COPY</button>
+            </div>
+
+            <div class="buttons">
+
+                <!-- Additional Scientific Functions moved inside .buttons -->
+                <button class="function" data-value="asin(">sin⁻¹</button>
+                <button class="function" data-value="acos(">cos⁻¹</button>
+                <button class="function" data-value="atan(">tan⁻¹</button>
+                <button class="function" data-value="cbrt(">∛</button>
+                <button class="function" data-value="root(">ⁿ√</button>
+
+                <button class="function" data-value="sinh(">sinh</button>
+                <button class="function" data-value="cosh(">cosh</button>
+                <button class="function" data-value="tanh(">tanh</button>
+                <button class="function" data-value="nCr(">nCr</button>
+                <button class="function" data-value="nPr(">nPr</button>
+
+                <button class="function" data-value="sin(">sin</button>
+                <button class="function" data-value="cos(">cos</button>
+                <button class="function" data-value="tan(">tan</button>
+                <button class="function" data-value="cot(">cot</button>
+                <button class="clear" data-action="clear">AC</button>
+
+                <button class="function" data-value="sec(">sec</button>
+                <button class="function" data-value="cosec(">cosec</button>
+                <button class="function" data-value="sqrt(">√</button>
+                <button class="function" data-value="log(">log</button>
+                <button class="clear" data-action="delete">DEL</button>
+
+                <button class="function" data-value="ln(">ln</button>
+                <button class="function" data-value="pi">π</button>
+                <button class="function" data-value="e">e</button>
+                <button class="function" data-value="^2">x²</button>
+                <button class="function" data-value="^">xʸ</button>
+
+                <button class="function" data-value="(">(</button>
+                <button class="function" data-value=")">)</button>
+                <button class="function" data-value="!">x!</button>
+                <button class="function" data-value="%">%</button>
+                <button class="operator" data-value="/">÷</button>
+
+                <button data-value="7">7</button>
+                <button data-value="8">8</button>
+                <button data-value="9">9</button>
+                <button class="operator" data-value="*">×</button>
+                <button class="operator" data-value="-">−</button>
+
+                <button data-value="4">4</button>
+                <button data-value="5">5</button>
+                <button data-value="6">6</button>
+                <button class="operator" data-value="+">+</button>
+                <button class="function" data-value="Ans">Ans</button>
+
+                <button data-value="1">1</button>
+                <button data-value="2">2</button>
+                <button data-value="3">3</button>
+                <button data-value="0">0</button>
+                <button data-value=".">.</button>
+
+                <button class="equal" data-action="calculate">=</button>
+
+            </div>
+
+            <!-- Equation Solver inside .calculator (or keep outside if it sits next to history) -->
+            <section class="equation-solver">
+                <h3>Equation Solver</h3>
+                <p>Solve ax² + bx + c = 0</p>
+
+                <div class="solver-inputs">
+                    <label>a
+                        <input type="number" id="coefficient-a" value="1">
+                    </label>
+                    <label>b
+                        <input type="number" id="coefficient-b" value="-3">
+                    </label>
+                    <label>c
+                        <input type="number" id="coefficient-c" value="2">
+                    </label>
+                </div>
+
+                <button id="solve-equation">Solve Equation</button>
+
+                <p id="solver-result">Enter coefficients and solve.</p>
+            </section>
+
+        </section>
+
+        <section class="history">
+            <div class="history-heading">
+                <h2>Calculation History</h2>
+                <button id="clear-history">Clear</button>
+            </div>
+
+            <ul id="history-list">
+                <li>No calculations yet</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="team-footer">
+        <h2>DEVELOPED BY</h2>
+        <h3>THE DECODERS</h3>
+
+        <div class="team-members">
+            <p>MAYANK KUMAR JHA</p>
+            <p>ANINDITA</p>
+            <p>PRABHASH</p>
+            <p>HARSHIT</p>
+        </div>
+
+        <p class="project-name">
+            SMART SCIENTIFIC CALCULATOR
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
